@@ -2,7 +2,7 @@
 
 **Vibe Browser** is a cutting-edge, local-first AI workspace that integrates autonomous agents directly into your desktop environment. It combines a modern Electron/React frontend with a powerful Python backend to deliver a private, offline-capable AI experience powered by local LLMs via Ollama.
 
-![Vibe Browser Dashboard](https://via.placeholder.com/800x450?text=Vibe+Browser+Dashboard)
+
 
 ## 🌟 Key Features
 
