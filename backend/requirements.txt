@@ -1,0 +1,10 @@
+flask
+flask-cors
+langgraph
+langchain
+langchain-ollama
+ollama
+playwright
+beautifulsoup4
+pillow
+numpy
